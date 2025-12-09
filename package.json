@@ -48,12 +48,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Mithmi/skillTreeMoY.git"
+    "url": "git+https://github.com/Mithmi/RoSkillTree.git"
   },
   "author": "Mithmi",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Mithmi/skillTreeMoY/issues"
+    "url": "https://github.com/Mithmi/RoSkillTree/issues"
   },
-  "homepage": "https://github.com/Mithmi/skillTreeMoY#readme"
+  "homepage": "https://github.com/Mithmi/RoSkillTree#readme"
 }
